@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="questions">
+        <div class="elements">
+            <label>
+                <h2>How many people live in your household?</h2>
+                <input type="number" id="noofpeople">
+            </label>
+        </div>
+
+<div class="elements">
+            <label>
+                <h2>What is your average daily electricity usage? (In kWh)</h2>
+                <input type="number" id="elecusg">
+            </label>
+        </div>
+
+        <div class="elements">
+            <h2>What is your primary source of cooking fuel?</h2>
+            <label><input type="radio" name="prims" value="lpg"> LPG</label>
+            <label><input type="radio" name="prims" value="electric"> Electric</label>
+            <label><input type="radio" name="prims" value="induction"> Induction</label>
+        </div>
+
+     <div class="elements">
+            <h2>Which appliances do you use daily?</h2>
+            <label><input type="checkbox" name="appliance" value="ac"> Air Conditioner</label>
+              <label><input type="checkbox" name="appliance" value="fridge"> Refrigerator</label>
+            <label><input type="checkbox" name="appliance" value="geyser"> Geyser</label>
+            <label><input type="checkbox" name="appliance" value="microwave"> Microwave</label>
+        </div>
+
+        <div class="elements">
+            <label>
+                <h2>How many hours does your AC run?</h2>
+                <input type="range" id="acRange" min="1" max="24" value="12" step="1" oninput="acOutput.value = acRange.value">
+                <output id="acOutput">12</output> hours
+            </label>
+        </div>
+
+<div class="elements">
+            <label>
+                <h2>Any additional comments (optional):</h2>
+                <textarea id="comments" name="comments" rows="4" placeholder="Type here if you have anything to add..."></textarea>
+            </label>
+        </div>
+
+        <button id="submitinfo">Next</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

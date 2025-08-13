@@ -1,0 +1,96 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    min-height: 100vh;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: bisque;
+    padding: 20px;
+}
+
+.intro {
+    width: 60vw;
+    padding: 10px;
+    background-color: bisque;
+    border-radius: 20px;
+}
+
+.persq, .questions {
+    width: 50vw;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    box-shadow: 5px 5px 15px 5px #888;
+    background-color: bisque;
+}
+
+.elements {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+input, textarea {
+    width: 100%;
+    height: 40px;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+textarea {
+    height: auto;
+}
+
+button {
+    cursor: pointer;
+    border-radius: 10px;
+    background-color: green;
+    font-size: 15px;
+    color: white;
+    padding: 10px;
+    width: 50%;
+    height: 45px;
+    border: none;
+}
+
+/* Tablet view */
+@media (max-width: 768px) {
+    .intro, .persq, .questions {
+        width: 90vw;
+    }
+
+    button {
+        width: 80%;
+    }
+}
+
+/* Mobile view */
+@media (max-width: 480px) {
+    body {
+        overflow-y: scroll;
+    }
+
+    .intro, .persq, .questions {
+        width: 95vw;
+        padding: 10px;
+    }
+
+    input, textarea {
+        width: 100%;
+    }
+
+    button {
+        height: 50px;
+    }
+}
